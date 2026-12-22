@@ -47,7 +47,6 @@ library ieee;
   use ieee.std_logic_unsigned.all;
   use ieee.numeric_std.all;
 
-library UNISIM;
 
 entity PACMAN_AUDIO is
   port (
@@ -101,7 +100,7 @@ begin
     end if;
   end process;
 
-	vol_ram : work.dpram generic map (4,4)
+	vol_ram : entity work.dpram generic map (4,4)
 	port map
 	(
 		clock_a   => CLK,
@@ -115,7 +114,7 @@ begin
 		q_b       => vol_ram_dout
 	);
   
-	frq_ram : work.dpram generic map (4,4)
+	frq_ram : entity work.dpram generic map (4,4)
 	port map
 	(
 		clock_a   => CLK,
@@ -196,7 +195,7 @@ begin
   prom_cs <= '1' when dn_addr(15 downto 14) = "11" else '0';
   rom1m_cs <= '1' when dn_addr(10 downto 8) = "100" else '0';
 
-  audio_rom_1m : work.dpram generic map (8,8)
+  audio_rom_1m : entity work.dpram generic map (8,8)
   port map
 	(
 		clock_a   => CLK,
