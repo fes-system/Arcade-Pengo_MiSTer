@@ -180,7 +180,7 @@ ca(1) <= char_sum_reg(1) xor xflip;
 ca(0) <= char_sum_reg(0) xor xflip;
 
 -- char roms
-char_rom_5ef : work.dpram generic map (14,8)
+char_rom_5ef : entity work.dpram generic map (14,8)
 port map
 (
 	clock_a   => clk,
@@ -240,7 +240,7 @@ end process;
 
 rom4a_cs <= '1' when dn_addr(11 downto 9) = "000" else '0';
 
-col_rom_4a : work.dpram generic map (9,8)
+col_rom_4a : entity work.dpram generic map (9,8)
 port map
 	(
 		clock_a   => CLK,
@@ -258,7 +258,7 @@ port map
 
 
 
-u_sprite_ram : work.dpram generic map (8,6)
+u_sprite_ram : entity work.dpram generic map (8,6)
 port map
 (
 	clock_a   => CLK,
@@ -302,7 +302,7 @@ final_col <= (others => '0') when (vout_hblank = '1') or (I_VBLANK = '1') else
 
 	rom7_cs <= '1' when dn_addr(10 downto 9) = "11" else '0';
 
-	col_rom_7f : work.dpram generic map (5,8)
+	col_rom_7f : entity work.dpram generic map (5,8)
 	port map
 	(
 		clock_a   => CLK,
