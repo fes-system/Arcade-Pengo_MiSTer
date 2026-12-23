@@ -1,0 +1,121 @@
+{
+  "expression": "BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later",
+  "files": [
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (C) 2017 Sorgelig"
+      ],
+      "license": "GPL-2.0-or-later",
+      "path": "Arcade-Pengo.sv"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80_ALU.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80_MCode.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80_Pack.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80_Reg.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/cpu/T80sed.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/dpram.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2021 Alan Steremberg",
+        "Copyright (c) 2021 Jim Gregory"
+      ],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/hiscore.v"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) MikeJ - January 2006"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/pacman_audio.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2021 Jim Gregory"
+      ],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/pause.v"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) MikeJ - January 2006",
+        "Copyright (c) Sorgelig - 2017"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/pengo.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) MikeJ - January 2006"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/pengo_video.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "copyright-holders:Nicola Salmoria, David Haywood"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/sega_decode.vhd"
+    }
+  ],
+  "format": 1,
+  "problems": [],
+  "project": "Arcade-Pengo",
+  "root_licence_files": []
+}

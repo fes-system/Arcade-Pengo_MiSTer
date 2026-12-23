@@ -365,7 +365,7 @@ cpu_data_in <=	cpu_vec_reg  when (cpu_iorq_l = '0') and (cpu_m1_l = '0') else
 					dipsw2       when iodec_dipsw2_l = '0'                    else
 					ram_data;
 
-u_program_rom : work.dpram generic map (15,8)
+u_program_rom : entity work.dpram generic map (15,8)
 port map
 (
 	clock_a   => clk,
@@ -403,7 +403,7 @@ u_rams_data_b <= hs_data_in;
 hs_data_out <= u_rams_q_b;
 vram_data <= u_rams_q_b;
 
-u_rams : work.dpram generic map (12,8)
+u_rams : entity work.dpram generic map (12,8)
 port map
 (
 	clock_a   => clk,
@@ -433,7 +433,7 @@ vram_addr <= '0' & hcnt(2) & vp & hp when hcnt(8)='1' else
              x"FF" & hcnt(6 downto 4) & hcnt(2) when hblank = '1' else
              '0' & hcnt(2) & hp(3) & hp(3) & hp(3) & hp(3) & hp(0) & vp;
 
-sprite_xy_ram : work.dpram generic map (4,8)
+sprite_xy_ram : entity work.dpram generic map (4,8)
 port map
 (
 	clock_a   => CLK,
